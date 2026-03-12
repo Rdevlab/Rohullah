@@ -1,0 +1,416 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+    <title>Rohullah Ahmadi | | UI/UX Designer</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header class="w-full h-screen bg-[var(--bg)]">
+      <nav
+        class="w-full px-8 py-4 bg-[var(--bg)] flex justify-between items-center text-[var(--color)] fixed top-0 left-0 z-50">
+        <div class="text-[var(--color3)]">UI / UX Designer</div>
+        <ul class="flex gap-6 text-[var(--color)]/60">
+          <li class="navActive text-[var(--color)]">
+            <a href="#home">Home</a>
+          </li>
+          <li class="navActive">
+            <a href="#about">About</a>
+          </li>
+          <li class="navActive">
+            <a href="#project">Porjects</a>
+          </li>
+          <li class="navActive">
+            <a href="#service">Services</a>
+          </li>
+          <li class="navActive">
+            <a href="#contact">Contact</a>
+          </li>
+        </ul>
+
+        <div class="flex gap-4 text-[var(--color)]/60 h-full items-center">
+          <a href="#"><i class="fab fa-whatsapp text-xl navActive"></i></a>
+          <a href="#"><i class="fab fa-instagram text-xl navActive"></i></a>
+          <a href="#"><i class="fab fa-github text-xl navActive"></i></a>
+          <a href="#"><i class="fab fa-threads text-xl navActive"></i></a>
+        </div>
+      </nav>
+
+      <section class="p-20 pb-0 w-full h-full flex justify-between items-center" id="home">
+        <div
+          class="w-full flex flex-col h-full gap-8 text-[var(--color)] items-start justify-center">
+          <div class="flex flex-col gap-2">
+            <h1 class="text-5xl font-semibold">Rohullah Ahmadi</h1>
+            <p class="w-[80%]">
+              Lorem ipsum dolor sit amet consectetur, adipisicing elit. Tempore repellat doloribus
+              ad distinctio molestiae consectetur, fugit eos, eveniet illo alias iusto ex libero
+              aperiam nihil ipsum voluptatibus ullam? Magni, enim!
+            </p>
+          </div>
+          <div class="flex flex-col gap-2 w-full">
+            <a
+              href="#"
+              class="py-2 px-4 w-1/2 text-[var(--color)]/60 hover:text-white hover:scale-110 transition-all duration-200 bg-[var(--color)]/20 rounded-sm list relative"
+              >UI & UX Designer</a
+            >
+            <a
+              href="#"
+              class="py-2 px-4 w-1/2 text-[var(--color)]/60 hover:text-white hover:scale-110 transition-all duration-200 bg-[var(--color)]/20 rounded-sm list relative"
+              >Web Applications</a
+            >
+
+            <a
+              href="#"
+              class="py-2 px-4 w-1/2 text-[var(--color)]/60 hover:text-white hover:scale-110 ease-in transition-all duration-200 bg-[var(--color)]/20 rounded-sm list relative"
+              >Mobile Applications</a
+            >
+          </div>
+          <div class="flex gap-8 items-center">
+            <a
+              href="#"
+              class="flex px-4 py-1 text-white rounded-md bg-[var(--color)]/40 hover:bg-transparent hover:scale-105 transition-all duration-300"
+              >Hire Me</a
+            >
+            <a
+              href="#"
+              class="flex px-4 py-1 text-white rounded-md bg-transparent hover:bg-[var(--color)]/40 hover:scale-105 transition-all duration-300"
+              >Read More</a
+            >
+          </div>
+        </div>
+
+        <img src="./assests/Designer.png" class="h-full" />
+
+        <a href="#">
+          <i class="fas fa-chevron-down absolute left-1/2 bottom-10 text-white animate-bounce"></i
+        ></a>
+      </section>
+    </header>
+
+    <main>
+      <!-- about -->
+      <section class="bg-[var(--bg)] flex flex-col items-center pt-20 h-screen" id="about">
+        <a href="#" class="p-1 px-4 rounded-full text-[var(--color3)] border"
+          ><i class="fas fa-check"></i> About Me</a
+        >
+        <div class="w-full flex gap-2 text-[var(--color)] p-6 h-full">
+          <div class="p-2 w-full flex h-full flex-col gap-4">
+            <!-- first page -->
+            <div
+              class="w-full h-full rounded-lg hover:bg-[var(--color)]/40 hover:text-[var(--color2)] transition-all duration-200 flex gap-2">
+              <img src="./assests/Designer.png" class="w-1/3" />
+              <div class="w-full flex flex-col gap-4 p-8">
+                <h1 class="text-4xl font-bold">Rohullah Ahmadi</h1>
+                <p class="text-sm">
+                  Lorem ipsum dolor sit, amet consectetur adipisicing elit. Veritatis optio
+                  necessitatibus, nisi repellendus distinctio debitis minima quidem expedita ipsum
+                  eligendi autem praesentium exercitationem ad saepe excepturi esse voluptas
+                  repellat similique.
+                </p>
+              </div>
+            </div>
+            <!-- skills page -->
+            <div
+              class="w-full h-full rounded-lg hover:bg-[var(--color)]/40 hover:text-[var(--color2)] flex flex-col p-6 items-center text-center gap-6">
+              <h1 class="text-2xl font-bold">My Skills</h1>
+              <div class="flex justify-between w-full">
+                <article class="flex flex-col gap-6 justify-center items-center">
+                  <h1 class="font-bold">Web Application</h1>
+                  <div class="w-20 h-20 border-6 rounded-full flex justify-center items-center">
+                    <p>80%</p>
+                  </div>
+                </article>
+
+                <article class="flex flex-col gap-6 justify-center items-center">
+                  <h1>Web Application</h1>
+                  <div class="w-20 h-20 border-6 rounded-full flex justify-center items-center">
+                    <p>80%</p>
+                  </div>
+                </article>
+
+                <article class="flex flex-col gap-6 justify-center items-center">
+                  <h1>Web Application</h1>
+                  <div class="w-20 h-20 border-6 rounded-full flex justify-center items-center">
+                    <p>80%</p>
+                  </div>
+                </article>
+
+                <article class="flex flex-col gap-6 justify-center items-center">
+                  <h1>Web Application</h1>
+                  <div class="w-20 h-20 border-6 rounded-full flex justify-center items-center">
+                    <p>80%</p>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </div>
+          <!-- primary skills -->
+          <div class="w-full flex p-2 flex-col gap-4">
+            <div class="w-full h-full flex gap-4">
+              <article
+                class="w-1/3 hover:bg-[var(--color)]/40 hover:text-[var(--color2)] rounded-md p-6 flex flex-col gap-4">
+                <h1 class="text-xl font-bold">Primary Skills</h1>
+                <ul class="text-md list-decimal list-inside flex flex-col gap-2 w-full">
+                  <li>Mobile design</li>
+                  <li>Flexible layouts</li>
+                  <li>device compatibility</li>
+                  <li>User interface</li>
+                  <li>Fixing bugs</li>
+                </ul>
+              </article>
+              <!-- library and framworks -->
+              <article
+                class="w-2/3 hover:bg-[var(--color)]/40 hover:text-[var(--color2)] rounded-md p-2 flex flex-col gap-6 text-center">
+                <h1 class="text-xl font-bold">Libraries and Frameworks</h1>
+                <div class="w-full flex justify-evenly">
+                  <article class="flex flex-col gap-2">
+                    <h1>React</h1>
+                    <span
+                      class="w-20 h-20 rounded-full border-4 flex justify-center items-center font-bold"
+                      >20%</span
+                    >
+                  </article>
+                  <article class="flex flex-col gap-2">
+                    <h1>Tailwind</h1>
+                    <span
+                      class="w-20 h-20 rounded-full border-4 flex justify-center items-center font-bold"
+                      >80%</span
+                    >
+                  </article>
+                  <article class="flex flex-col gap-2">
+                    <h1>Node.js</h1>
+                    <span
+                      class="w-20 h-20 rounded-full border-4 flex justify-center items-center font-bold"
+                      >10%</span
+                    >
+                  </article>
+                </div>
+              </article>
+            </div>
+            <div class="w-full h-full flex gap-4">
+              <!-- ratings -->
+              <article
+                class="w-2/3 hover:bg-[var(--color)]/40 hover:text-[var(--color2)] rounded-md p-4 flex flex-col gap-4 text-center">
+                <h1 class="font-bold text-2xl">Rating & Porjects</h1>
+                <div class="flex flex-wrap gap-4 justify-between w-full text-start p-8">
+                  <span class="flex flex-col gap-2 text-center">
+                    <h1 class="text-4xl font-bold">113</h1>
+                    <p>Repository likes</p>
+                  </span>
+                  <span class="flex flex-col gap-2 text-center">
+                    <h1 class="text-4xl font-bold">2K+</h1>
+                    <p>Customers</p>
+                  </span>
+                  <span class="flex flex-col gap-2 text-center">
+                    <h1 class="text-4xl font-bold">7.6</h1>
+                    <p>Ratings</p>
+                  </span>
+                </div>
+              </article>
+              <article class="w-1/3 hover:bg-[var(--color)]/40 rounded-md p-2"></article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- projects -->
+      <section
+        class="bg-[var(--bg)] flex flex-col items-center pt-20 min-h-screen gap-4"
+        id="project">
+        <a href="#" class="p-1 px-4 rounded-full text-[var(--color3)] border"
+          ><i class="fas fa-check"></i> Porjects</a
+        >
+        <nav class="w-max flex p-1 px-4 gap-6 text-[var(--color)]">
+          <a
+            href="#"
+            class="border px-4 p-1 rounded-full hover:text-[var(--color3)] duration-300 text-sm"
+            >UIs & UXes</a
+          >
+          <a
+            href="#"
+            class="border px-4 p-1 rounded-full hover:text-[var(--color3)] duration-300 text-sm"
+            >React & Taiwind</a
+          >
+          <a
+            href="#"
+            class="border px-4 p-1 rounded-full hover:text-[var(--color3)] duration-300 text-sm"
+            >Html & Css</a
+          >
+          <a
+            href="#"
+            class="border px-4 p-1 rounded-full hover:text-[var(--color3)] duration-300 text-sm"
+            >Html & Css</a
+          >
+        </nav>
+        <div class="w-full text-[var(--color)] h-full flex flex-wrap p-20">
+          <article class="w-1/3 p-4 flex flex-col gap-4 hover:bg-[var(--color)]/40 rounded-md">
+            <img src="./assests/aurum-library.png" class="w-full rounded-md" />
+            <h1>Aurum Online Library</h1>
+            <p>
+              You can download, save and share any kinds of book you want and even sugest for more
+              books
+            </p>
+            <a href="#">see</a>
+          </article>
+
+          <article class="w-1/3 p-4 flex flex-col gap-4 hover:bg-[var(--color)]/40 rounded-md">
+            <img src="./assests/boxmarket.png" class="w-full rounded-md" />
+            <h1>Box Market</h1>
+            <p>You can order any kinks of items you want for perosnal use and household uses.</p>
+            <a href="#">see</a>
+          </article>
+
+          <article class="w-1/3 p-4 flex flex-col gap-4 hover:bg-[var(--color)]/40 rounded-md">
+            <img src="./assests/flipcoin.png" class="w-full rounded-md" />
+            <h1>Flip the Coin</h1>
+            <p>You can play a game and enjoy your free time. Generated with results and effects</p>
+            <a href="#">see</a>
+          </article>
+
+          <article class="w-1/3 p-4 flex flex-col gap-4 hover:bg-[var(--color)]/40 rounded-md">
+            <img src="./assests/resturant.png" class="w-full rounded-md" />
+            <h1>Afghan Food Resturant</h1>
+            <p>A resturant in Afghanistan where has any kind of tradtional foods of afghanistan</p>
+            <a href="#">see</a>
+          </article>
+
+          <article class="w-1/3 p-4 flex flex-col gap-4 hover:bg-[var(--color)]/40 rounded-md">
+            <img src="./assests/resume1.png" class="w-full rounded-md" />
+            <h1>A simple Personal Portfolio</h1>
+            <p>Single page portfolio designed to share single page datas to your customers</p>
+            <a href="#">see</a>
+          </article>
+
+          <article class="w-1/3 p-4 flex flex-col gap-4 hover:bg-[var(--color)]/40 rounded-md">
+            <img src="./assests/resume2.png" class="w-full rounded-md" />
+            <h1>Fully Responsive Personal Portfolio</h1>
+            <p>Generated for mutlipage users and added with sound effects. with responsive UI.</p>
+            <a href="#">see</a>
+          </article>
+        </div>
+      </section>
+
+      <!-- services -->
+      <section
+        id="service"
+        class="bg-[var(--bg)] flex flex-col items-center pt-20 p-10 min-h-screen w-full gap-4">
+        <a href="#" class="p-1 px-4 rounded-full text-[var(--color3)] border"
+          ><i class="fas fa-check"></i> What I offer</a
+        >
+        <div class="w-full h-full flex">
+          <div class="flex flex-col gap-4 p-8 w-[30%]">
+            <h1 class="text-[var(--color)] text-2xl font-bold">My Offers</h1>
+            <span
+              class="list text-[var(--color)] px-4 py-2 bg-[var(--color)]/40 relative hover:text-white hover:scale-105 duration-300 cursor-pointer"
+              ><i class="fas fa-laptop mr-4"></i> Web Applications</span
+            >
+            <span
+              class="list text-[var(--color)] px-4 py-2 bg-[var(--color)]/40 relative hover:text-white hover:scale-105 duration-300 cursor-pointer"
+              ><i class="fas fa-mobile mr-4"></i>Mobile Applications</span
+            >
+            <span
+              class="list text-[var(--color)] px-4 py-2 bg-[var(--color)]/40 relative hover:text-white hover:scale-105 duration-300 cursor-pointer"
+              ><i class="fas fa-brush mr-4"></i> UI & UX designing</span
+            >
+            <span
+              class="list text-[var(--color)] px-4 py-2 bg-[var(--color)]/40 relative hover:text-white hover:scale-105 duration-300 cursor-pointer"
+              ><i class="fas fa-users mr-4"></i> Porject management</span
+            >
+            <span
+              class="list text-[var(--color)] px-4 py-2 bg-[var(--color)]/40 relative hover:text-white hover:scale-105 duration-300 cursor-pointer"
+              ><i class="fas fa-database mr-4"></i> Backend Development</span
+            >
+          </div>
+          <div class="w-full flex flex-col p-8 text-center">
+            <h1 class="text-[var(--color)] text-2xl font-bold">Technologies</h1>
+            <div class="w-full text-[var(--color)] flex flex-wrap p-4">
+              <article
+                class="w-1/5 p-4 rounded-md hover:bg-[var(--color)]/40 h-auto duration-300 cursor-pointer flex-col flex gap-4 justify-center items-center">
+                <i class="fab fa-html5 text-4xl"></i>
+                <div class="text-center">
+                  <p>80%</p>
+                  <h1 class="font-bold">Html</h1>
+                </div>
+              </article>
+
+              <article
+                class="w-1/5 p-4 rounded-md hover:bg-[var(--color)]/40 h-auto duration-300 cursor-pointer flex-col flex gap-4 justify-center items-center">
+                <i class="fab fa-css text-4xl"></i>
+                <div class="text-center">
+                  <p>80%</p>
+                  <h1 class="font-bold">Css</h1>
+                </div>
+              </article>
+
+              <article
+                class="w-1/5 p-4 rounded-md hover:bg-[var(--color)]/40 h-auto duration-300 cursor-pointer flex-col flex gap-4 justify-center items-center">
+                <i class="fab fa-js text-4xl"></i>
+                <div class="text-center">
+                  <p>80%</p>
+                  <h1 class="font-bold">Java script</h1>
+                </div>
+              </article>
+
+              <article
+                class="w-1/5 p-4 rounded-md hover:bg-[var(--color)]/40 h-auto duration-300 cursor-pointer flex-col flex gap-4 justify-center items-center">
+                <i class="fab fa-flutter text-4xl"></i>
+                <div class="text-center">
+                  <p>80%</p>
+                  <h1 class="font-bold">Flutter</h1>
+                </div>
+              </article>
+
+              <article
+                class="w-1/5 p-4 rounded-md hover:bg-[var(--color)]/40 h-auto duration-300 cursor-pointer flex-col flex gap-4 justify-center items-center">
+                <i class="fab fa-react text-4xl"></i>
+                <div class="text-center">
+                  <p>80%</p>
+                  <h1 class="font-bold">React</h1>
+                </div>
+              </article>
+
+              <article
+                class="w-1/5 p-4 rounded-md hover:bg-[var(--color)]/40 h-auto duration-300 cursor-pointer flex-col flex gap-4 justify-center items-center">
+                <i class="fab fa-node-js text-4xl"></i>
+                <div class="text-center">
+                  <p>80%</p>
+                  <h1 class="font-bold">Node js</h1>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- contact -->
+      <section class="w-full h-[50vh] bg-[var(--color2)] p-10 relative" id="contact">
+        <div
+          class="w-full full border border-white/40 m-auto flex flex-col gap-4 text-white justify-center items-center p-8 rounded-4xl">
+          <p class="text-xl">I usually reply within 24 hours</p>
+          <a href="#" class="text-4xl font-bold">rohullahahmadi531@gmail.com</a>
+          <div class="flex items-center text-[var(--color)] gap-2">
+            <span class="h-[1px] w-30 bg-white/40"></span>
+            <span>OR</span>
+            <span class="h-[1px] w-30 bg-white/40"></span>
+          </div>
+          <div class="flex gap-4 text-[var(--color)] h-full items-center">
+            <a href="#"><i class="fab fa-whatsapp text-2xl"></i></a>
+            <a href="#"><i class="fab fa-instagram text-2xl"></i></a>
+            <a href="#"><i class="fab fa-github text-2xl"></i></a>
+            <a href="#"><i class="fab fa-threads text-2xl"></i></a>
+          </div>
+          <div
+            class="border-t-[1px] border-[var(--color)]/40 w-full h-max flex justify-between p-2 items-center">
+            <span class="text-sm">&copy Rohullah Ahmadi 2026</span>
+            <a href="#home"><i class="fas fa-home"></i></a>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

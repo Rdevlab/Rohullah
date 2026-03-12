@@ -1,0 +1,55 @@
+::-webkit-scrollbar {
+  display: none;
+}
+:root {
+  --color: rgb(216, 216, 216);
+  --color2: rgb(0, 0, 0);
+  --color3: rgb(0, 255, 0);
+  --bg: rgb(0, 0, 0);
+}
+* {
+  font-family: Arial, Helvetica, sans-serif;
+  outline: none;
+  scroll-behavior: smooth;
+}
+
+@font-face {
+  font-family: "geraldine";
+  src: url(./fonts/GERALDINE\ PERSONAL\ USE.ttf);
+}
+
+@font-face {
+  font-family: "mollani";
+  src: url(./fonts/Mollani-Regular.ttf);
+}
+
+@font-face {
+  font-family: "monthera";
+  src: url(./fonts/Monthera.otf);
+}
+
+@font-face {
+  font-family: "moralana";
+  src: url(./fonts/Moralana\ DEMO.otf);
+}
+@font-face {
+  font-family: "transcity";
+  src: url(./fonts/Transcity\ DEMO.otf);
+}
+
+.navActive:hover {
+  color: var(--color);
+  transition: all 0.2s linear;
+}
+.list::after {
+  content: "";
+  display: flex;
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  border-top-left-radius: 20px;
+  border-bottom-left-radius: 20px;
+  width: 5px;
+  background-color: white;
+}
