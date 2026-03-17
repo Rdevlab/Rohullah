@@ -107,16 +107,14 @@
 
   <main>
     <!-- about -->
-
-
-    <section class="w-full flex flex-col gap-4 h-screen pt-20 p-10 bg-[var(--color2)] text-[var(--color)] items-center" id="about">
+    <section class="w-full flex flex-col gap-4 max-h-screen xl:pt-20 md:pt-20 p-10 bg-[var(--color2)] text-[var(--color)] items-center" id="about">
       <a href="#" class="p-1 px-4 w-max rounded-full text-[var(--color3)] border"><i class="fas fa-check"></i> About
         Me</a>
 
       <div class="p-2 w-full flex items-center  h-1/2 gap-4">
         <!-- first page -->
         <div
-          class="w-full h-full rounded-lg hover:bg-[var(--color3)]/30  transition-all duration-200 md:flex xl:flex hidden gap-2 overflow-hidden">
+          class="w-full h-max rounded-lg hover:bg-[var(--color3)]/30  transition-all duration-200 xl:flex md:flex hidden gap-2 overflow-hidden">
           <img src="./assests/Designer.png" class="w-1/3" />
           <div class="w-full flex flex-col gap-4 p-8">
             <h1 class="text-4xl font-bold">Rohullah Ahmadi</h1>
@@ -131,7 +129,7 @@
           class="xl:w-2/3 md:w-2/3 w-full h-full hover:bg-[var(--color3)]/30  rounded-md p-4 flex flex-col gap-4 text-center">
           <h1 class="font-bold text-2xl">Rating & Porjects</h1>
           <div
-            class="flex flex-wrap flex-col md:flex-row xl:flex-row  gap-4 justify-between w-full text-start xl:p-8 md:p-8">
+            class="flex flex-wrap  md:flex-row xl:flex-row  gap-4 justify-between w-full text-start xl:p-8 md:p-8">
             <span class="flex flex-col gap-2 text-center">
               <h1 class="text-4xl font-bold">113</h1>
               <p>Repository likes</p>
@@ -148,10 +146,10 @@
         </article>
       </div>
       <div
-        class="w-full h-full rounded-lg hover:bg-[var(--color3)]/30  md:flex xl:flex hidden flex-col p-6 xl:px-20 md:px-20 items-center text-center gap-6">
+        class="w-full h-max rounded-lg hover:bg-[var(--color3)]/30  flex  flex-col xl:p-6 md:p-6 xl:px-20 md:px-20 items-center text-center gap-6">
         <h1 class="text-2xl font-bold">My Skills</h1>
-        <div class="flex  items-center justify-around w-full">
-          <article class="flex flex-col gap-6 justify-center items-center w-1/7 drop-shadow-xl hover:drop-shadow-black ease duration-300 cursor-context-menu hover:scale-110">
+        <div class="flex  flex-wrap gap-6 justify-between   items-center  w-full">
+          <article class="flex flex-col gap-2 justify-center items-center xl:w-1/7 md:w-1/7  drop-shadow-xl hover:drop-shadow-black ease duration-300 cursor-context-menu hover:scale-110">
             <h1 class="font-bold">Web App</h1>
             <div
               class="w-20 h-20 rounded-full flex items-center justify-center bg-[conic-gradient(#22c55e_80%,#e5e7eb_0)]">
@@ -161,7 +159,7 @@
             </div>
           </article>
 
-          <article class="flex flex-col gap-6 justify-center items-center  w-1/7  drop-shadow-xl hover:drop-shadow-black ease duration-300 cursor-context-menu hover:scale-110">
+          <article class="flex flex-col gap-2 justify-center items-center  xl:w-1/7 md:w-1/7  drop-shadow-xl hover:drop-shadow-black ease duration-300 cursor-context-menu hover:scale-110">
             <h1 class="font-bold">Mobile App</h1>
             <div
               class="w-20 h-20 rounded-full flex items-center justify-center bg-[conic-gradient(#22c55e_0%,#e5e7eb_0)]">
@@ -170,7 +168,7 @@
               </div>
           </article>
 
-          <article class="flex flex-col gap-6 justify-center items-center  w-1/7 drop-shadow-xl hover:drop-shadow-black ease duration-300 cursor-context-menu hover:scale-110">
+          <article class="md:flex xl:flex hidden flex-col gap-2 justify-center items-center  xl:w-1/7 md:w-1/7 drop-shadow-xl hover:drop-shadow-black ease duration-300 cursor-context-menu hover:scale-110">
             <h1 class="font-bold">Responsive Design</h1>
             <div
               class="w-20 h-20 rounded-full flex items-center justify-center bg-[conic-gradient(#22c55e_90%,#e5e7eb_0)]">
@@ -179,7 +177,7 @@
               </div>
           </article>
 
-          <article class="flex flex-col gap-6 justify-center items-center  w-1/7 drop-shadow-xl hover:drop-shadow-black ease duration-300 cursor-context-menu hover:scale-110">
+          <article class="flex flex-col gap-2 justify-center items-center  xl:w-1/7 md:w-1/7  drop-shadow-xl hover:drop-shadow-black ease duration-300 cursor-context-menu hover:scale-110">
             <h1 class="font-bold">DataBase</h1>
             <div
               class="w-20 h-20 rounded-full flex items-center justify-center bg-[conic-gradient(#22c55e_0%,#e5e7eb_0)]">
@@ -187,7 +185,7 @@
                 0%
               </div>
           </article>
-          <article class="flex flex-col gap-6 justify-center items-center  w-1/7 drop-shadow-xl hover:drop-shadow-black ease duration-300 cursor-context-menu hover:scale-110">
+          <article class="flex flex-col gap-2 justify-center items-center  xl:w-1/7 md:w-1/7  drop-shadow-xl hover:drop-shadow-black ease duration-300 cursor-context-menu hover:scale-110">
             <h1 class="font-bold">React</h1>
             <div
               class="w-20 h-20 rounded-full flex items-center justify-center bg-[conic-gradient(#22c55e_10%,#e5e7eb_0)]">
@@ -195,7 +193,7 @@
                 10%
               </div>
           </article>
-          <article class="flex flex-col gap-6 justify-center items-center  w-1/7 drop-shadow-xl hover:drop-shadow-black ease duration-300 cursor-context-menu hover:scale-110">
+          <article class="flex flex-col gap-2 justify-center items-center  xl:w-1/7 md:w-1/7  drop-shadow-xl hover:drop-shadow-black ease duration-300 cursor-context-menu hover:scale-110">
             <h1 class="font-bold">Tailwind</h1>
             <div
               class="w-20 h-20 rounded-full flex items-center justify-center bg-[conic-gradient(#22c55e_90%,#e5e7eb_0)]">
@@ -203,7 +201,7 @@
                 90%
               </div>
           </article>
-          <article class="flex flex-col gap-6 justify-center items-center  w-1/7 drop-shadow-xl hover:drop-shadow-black ease duration-300 cursor-context-menu hover:scale-110">
+          <article class="flex flex-col gap-2 justify-center items-center  xl:w-1/7 md:w-1/7 drop-shadow-xl hover:drop-shadow-black ease duration-300 cursor-context-menu hover:scale-110">
             <h1 class="font-bold">Node.js</h1>
             <div
               class="w-20 h-20 rounded-full flex items-center justify-center bg-[conic-gradient(#22c55e_0%,#e5e7eb_0)]">
