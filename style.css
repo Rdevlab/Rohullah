@@ -38,7 +38,7 @@
 }
 
 .navActive:hover {
-  color: var(--color);
+  color: var(--color3);
   transition: all 0.2s linear;
 }
 .list::after {
